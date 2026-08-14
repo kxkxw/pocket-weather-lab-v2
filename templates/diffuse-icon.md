@@ -126,5 +126,6 @@ TECHNICAL: 1:1 aspect ratio, high resolution, premium volumetric render quality
   닫힌 외곽선이 되살아나 이 템플릿의 목적이 사라진다.
 - 패밀리 일관성은 **배경 · 조명 방향 · 카메라 · 스케일**로 유지한다.
   재질 언어가 다른 것은 의도된 것이다.
-- 이 템플릿을 쓸 후보: Sunlight, Aurora, Fog, Wind, Tornado
-  (D안 working set 기준. 확정 아님)
+- 이 템플릿을 쓸 후보: **Sunlight, Aurora, Fog, Tornado**
+  (Wind는 판단 보류 — 리본은 외곽선이 닫히지만 매질 자체는 비가시다. 양쪽 다 시도해본다)
+- subject별 템플릿 배정은 `subjects/icon-set.md`에서 관리한다.

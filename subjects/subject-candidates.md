@@ -425,6 +425,10 @@ A의 장점을 일부 흡수하고 싶다면 **D에서 Hail → Dew** 교체를 
 
 ## D안 — Phase 2 working set (unconfirmed)
 
+> **제작용 문서는 `subjects/icon-set.md`다.**
+> 이 절은 평가 결과로서의 기록이고, 실제 제작(템플릿 배정·생성 현황·주의사항)은
+> `icon-set.md`에서 관리한다. 같은 내용을 두 곳에서 고치지 않는다.
+
 > **상태: Phase 2 working set — unconfirmed. FINAL 아님.**
 >
 > 아래 12종은 Phase 2를 진행하기 위한 **작업용 세트**이며 최종 12개 확정이 아니다.

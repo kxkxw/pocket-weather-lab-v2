@@ -34,10 +34,15 @@ V1은 참고용 아카이브로 두고 수정하지 않는다.
 
 | 파일 | 내용 |
 |---|---|
+| **`SHARE.md`** | **실험 공유용 글** — 무엇을 시도했고 무엇이 실패했는지 |
 | `CLAUDE.md` | 워크플로우 · 크레딧 규칙 · Phase 게이트 · 학습 루프 |
 | `PROJECT-BRIEF.md` | 콘셉트 · 성공조건 3가지 · 설계 원칙 5가지 |
-| `EXPERIMENT-LOG.md` | V1 교훈 (Sunny / Subject 시스템 / Process) |
-| `subjects/subject-candidates.md` | 후보 20개 · 4축 채점 · 12개 조합 제안 |
+| `EXPERIMENT-LOG.md` | V1 교훈 + 멘토 피드백 (경로 버그 / 외곽선 충돌) |
+| **`subjects/icon-set.md`** | **제작용** — 12개 subject · 템플릿 배정 · 생성 현황 |
+| `subjects/subject-candidates.md` | 평가 기록 — 후보 20개 5축 채점 · A/B/C/D 비교 |
+| `templates/glass-icon.md` | 닫힌 외곽선용 골격 (강의 원본) |
+| `templates/diffuse-icon.md` | 확산형용 골격 (V2 신규) |
+| `prompts/` | 확정된 프롬프트 로그 + 시행착오 기록 |
 | `reference/upstream/` | 강의 원본 스냅샷 (읽기 전용, 수정 금지) |
 
 ## 베이스라인

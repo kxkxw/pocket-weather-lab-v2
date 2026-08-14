@@ -158,7 +158,8 @@ V1은 1회성 형태 오류를 전역 파일에 계속 누적해서 전역 프�
 |---|---|
 | `PROJECT-BRIEF.md` | 콘셉트·성공조건·설계 원칙 |
 | `EXPERIMENT-LOG.md` | V1 교훈 (학습 자료 — 전역 Negative로 복사 금지) |
-| `subjects/subject-candidates.md` | subject 후보·평가·12개 제안 (미확정) |
+| `subjects/icon-set.md` | **제작용** — 12개 subject·템플릿 배정·생성 현황·주의사항 |
+| `subjects/subject-candidates.md` | 평가 기록 — 후보 20개 채점과 A/B/C/D 비교 |
 | `style/higgsfield-style.md` | 공통 스타일 (강의 원본 — 수정하지 않음) |
 | `templates/glass-icon.md` | 닫힌 외곽선용 골격 (강의 원본 — 수정하지 않음) |
 | `templates/diffuse-icon.md` | 확산형용 골격 (V2 신규 — glass-icon의 대안) |

@@ -1,0 +1,7 @@
+.DS_Store
+.env
+*.log
+
+# 생성물 로컬 캐시 (결과는 URL로 전달한다)
+/generated/
+/tmp/

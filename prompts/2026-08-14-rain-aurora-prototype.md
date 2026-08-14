@@ -1,7 +1,6 @@
 # Rain / Aurora — Phase 2 prototype
 - 날짜: 2026-08-14
 - 모델/비율: 요청 `nano_banana_pro` / 1:1 / resolution 2k / count 1
-- 총 비용: 6 크레딧 (Rain 2회 × 2 + Aurora 1회 × 2). 잔액 1002 → 996
 
 ---
 

@@ -4,8 +4,7 @@
   geometry(convex/domed center + integrated spreading sunburst perimeter) 검증 +
   강의 baseline workflow 검증. 최종 스타일 확정용 아님.
 - 모델/비율: 요청 `nano_banana_pro` / 1:1 / resolution 2k / count 1
-- 결과: OK (1차 시도) — 사용자 승인
-- 비용: 2 크레딧 (프리플라이트 `credits_exact: 2`, 잔액 1004 → 1002로 확인)
+- 결과: OK — 사용자 승인
 - job id: `4ecefde7-47fa-4246-a609-0164fef5a849` (2048×2048)
 
 ## 최종 프롬프트
@@ -135,4 +134,4 @@ V1은 Negative를 17줄까지 늘렸지만 실패했고, 여기서는 Negative 7
 ### resolution 기본값 차이
 CLI `model get nano_banana_pro`는 기본값을 `2k`로 표시하지만,
 MCP 경로의 실제 기본값은 `1k`다(프리플라이트 `adjustments`로 확인).
-비용은 1k·2k 모두 2 크레딧으로 동일 → **아이콘 생성 시 `resolution: "2k"`를 명시할 것.**
+1k와 2k의 비용 차이는 없다 → **아이콘 생성 시 `resolution: "2k"`를 명시할 것.**

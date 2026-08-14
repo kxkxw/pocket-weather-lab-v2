@@ -7,7 +7,7 @@ V1은 참고용 아카이브로 두고 수정하지 않는다.
 
 ## 현재 상태
 
-**Phase 2 완료 — prototype 3개(Sunlight · Rain · Aurora) 검증. 총 8 크레딧 사용.**
+**Phase 2 완료 — prototype 3개(Sunlight · Rain · Aurora) 검증.**
 
 | Phase | 내용 | 상태 |
 |---|---|---|

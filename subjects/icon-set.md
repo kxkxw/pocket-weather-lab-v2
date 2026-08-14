@@ -24,7 +24,6 @@
 | 배경 | pure black (#000000) |
 | 조명 | 상단 좌측 키라이트 |
 | **스타일 기준 아이콘** | **Rain** ← 이후 subject는 이 이미지를 `image_references`로 사용 |
-| 장당 비용 | 2 크레딧 |
 
 **`cloud + X` 문법은 하나도 쓰지 않는다.** 12개가 12개의 서로 다른 실루엣 원형을 갖는다.
 
@@ -86,12 +85,11 @@ R(인식성)이 높은 subject일수록 관습적 표현으로 되돌아가려�
 | Phase | 내용 | 상태 |
 |---|---|---|
 | 1 | 후보 20개 평가 → 12개 working set 도출 | ✅ 완료 |
-| 2 | prototype 3개(Sunlight·Rain·Aurora) 검증 | ✅ 완료 (8 크레딧) |
+| 2 | prototype 3개(Sunlight·Rain·Aurora) 검증 | ✅ 완료 |
 | 3 | 공통 style 확정 — **스케일·접지 규약** 정의 | ⏸ 예정 |
 | 4 | 나머지 subject 확장 | — |
 
 **생성 완료: 1 / 12** (Rain)
-**누적 사용: 8 크레딧** (Sunlight 1 · Rain 2 · Aurora 1)
 
 ---
 

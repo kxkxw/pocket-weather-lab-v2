@@ -43,6 +43,7 @@ V1은 참고용 아카이브로 두고 수정하지 않는다.
 | `templates/glass-icon.md` | 닫힌 외곽선용 골격 (강의 원본) |
 | `templates/diffuse-icon.md` | 확산형용 골격 (V2 신규) |
 | `prompts/` | 확정된 프롬프트 로그 + 시행착오 기록 |
+| `output/` | 생성된 프로토타입 이미지 (1차 실패본 포함) |
 | `reference/upstream/` | 강의 원본 스냅샷 (읽기 전용, 수정 금지) |
 
 ## 베이스라인

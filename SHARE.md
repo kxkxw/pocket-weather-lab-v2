@@ -81,7 +81,7 @@ R을 도입하자 **`S ≥ 4` 그리고 `R ≥ 4`를 동시에 만족하는 후�
 
 ### Sunlight — 발광 계열
 
-![Sunlight](https://d8j0ntlcm91z4.cloudfront.net/user_3Hct9uvMDrzkOVQXLbQmodixzze/hf_20260814_070444_4ecefde7-47fa-4246-a609-0164fef5a849.png)
+![Sunlight](output/01-sunlight.png)
 
 **V1 실패는 재현되지 않았다.** 바이러스 형태도, 붙은 막대 광선도 나오지 않았다.
 바꾼 것은 Negative가 아니라 **positive 서술**이었다.
@@ -95,7 +95,7 @@ Negative는 7줄(그중 V1 유래 3줄)로 충분했다. V1은 17줄로도 안 �
 
 ### Rain — 액체 계열
 
-![Rain](https://d8j0ntlcm91z4.cloudfront.net/user_3Hct9uvMDrzkOVQXLbQmodixzze/hf_20260814_075213_5515d0cb-11cd-4dc7-9dbc-a8d2424a8d5b.png)
+![Rain](output/02-rain.png)
 
 **1차는 실패했다.** 구름은 지웠는데 프롬프트에 `a heavier gathered head at the top`이 남아 있었고,
 모델이 이를 "매달린 원천"으로 해석해 낙하가 아니라 **점적(dripping)**이 됐다.
@@ -113,7 +113,7 @@ Negative는 7줄(그중 V1 유래 3줄)로 충분했다. V1은 17줄로도 안 �
 
 ### Aurora — 볼류메트릭 계열
 
-![Aurora](https://d8j0ntlcm91z4.cloudfront.net/user_3Hct9uvMDrzkOVQXLbQmodixzze/hf_20260814_082459_0c2af7bd-2c1f-4630-82d7-33a002966d9c.png)
+![Aurora](output/03-aurora.png)
 
 주름·색 중첩·3D 입체는 성립했지만, 지시한 것 중 두 가지가 안 됐다.
 **세로가 길지 않았고**(거의 정사각형), **하단이 깃털처럼 흩어지지 않고 매끄럽게 잘렸다.**
